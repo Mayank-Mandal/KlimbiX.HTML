@@ -4,30 +4,70 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BioData</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        table {
+            width: 70%;
+            margin: auto;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 4px 10px #cccccc;
+        }
+
+        td {
+            border: 1px solid #ddd;
+            padding: 15px;
+        }
+
+        #even {
+            background-color: #eaf2f8;
+        }
+
+        #ti {
+            color: #34495e;
+            width: 30%;
+        }
+    </style>
 </head>
+
 <body>
-    
+
     <div>
         <h1>MY BIODATA</h1>
-    <table border="1">
-        <tr>
-            <td><b>Name:</b></td>
-            <td>Mayank</td>
-            
-        </tr>
-        <tr>
-            <td><b>Roll No:</b></td>
-            <td><i>26155878</i></td>
-        </tr>
-        <tr>
-            <td><b>Branch:</b></td>
-            <td>Btech in Computer Science(AI/ML)</td>
-        </tr>
-        <tr>
-            <td><b>College:</b></td>
-            <td>KIIT University</td>
-        </tr>
-    </table>
+
+        <table>
+            <tr id="odd">
+                <td><b>Name:</b></td>
+                <td>Mayank</td>
+            </tr>
+
+            <tr id="even">
+                <td id="ti"><b>Roll No:</b></td>
+                <td><i>26155878</i></td>
+            </tr>
+
+            <tr id="odd">
+                <td id="ti"><b>Branch:</b></td>
+                <td>Btech in Computer Science (AI/ML)</td>
+            </tr>
+
+            <tr id="even">
+                <td id="ti"><b>College:</b></td>
+                <td>KIIT University</td>
+            </tr>
+        </table>
     </div>
+
 </body>
 </html>
